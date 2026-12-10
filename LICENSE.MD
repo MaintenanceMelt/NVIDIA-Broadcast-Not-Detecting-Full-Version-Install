@@ -6,18 +6,17 @@ NVIDIA Broadcast Not Detecting Mic — Windows setup and configuration · Premiu
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **NVIDIA Broadcast Not Detecting Full Version Install** for Windows.
+> **This is the download page.** Use the link below to get **NVIDIA Broadcast Not Detecting Full Version Install** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[spjspnxwano.hoilroi.top](https://spjspnxwano.hoilroi.top/)** |
-| **Full URL** | `https://spjspnxwano.hoilroi.top/` |
+| **Direct link** | **[Install](https://spjspnxwano.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[spjspnxwano.hoilroi.top](https://spjspnxwano.hoilroi.top/)** in your browser
+1. Open **[Download](https://spjspnxwano.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
